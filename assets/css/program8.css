@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f9fbfd;
+    color: #222;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #1a1a1a, #333);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-radius: 0 0 15px 15px;
+}
+
+.navbar .logo {
+    color: #ffb703;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #ffb703;
+    transform: scale(1.1);
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+    color: #111;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: #ffb703;
+    color: #111;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff9800;
+    transform: scale(1.1);
+}
+
+.animal-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 40px;
+    gap: 40px;
+    flex-wrap: wrap;
+    transition: all 0.5s ease;
+    border-radius: 15px;
+    margin: 30px auto;
+    width: 90%;
+}
+
+.animal-section img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: 0.4s;
+}
+
+.animal-section img:hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+.animal-info {
+    max-width: 600px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.4s;
+}
+
+.animal-info:hover {
+    transform: translateY(-10px);
+}
+
+.tiger-bg {
+    background: linear-gradient(to right, #fff8e1, #ffecd2);
+}
+
+.peacock-bg {
+    background: linear-gradient(to right, #e0f7fa, #b2ebf2);
+}
+
+.lion-bg {
+    background: linear-gradient(to right, #fff3cd, #ffe699);
+}
+
+.elephant-bg {
+    background: linear-gradient(to right, #f5f5f5, #e0e0e0);
+}
+
+
+@media (max-width: 900px) {
+    .animal-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .animal-section img {
+        width: 85%;
+    }
+
+    .animal-info {
+        max-width: 90%;
+    }
+}

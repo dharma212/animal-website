@@ -1,0 +1,83 @@
+.footer {
+    background: linear-gradient(90deg, #1a1a1a, #333);
+    color: white;
+    padding: 50px 20px 20px;
+    border-radius: 15px 15px 0 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.footer-container h3 {
+    color: #ffb703;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer-container p, 
+.footer-container a, 
+.footer-container li {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.6;
+    text-decoration: none;
+}
+
+.footer-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-container a:hover {
+    color: #ffb703;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.social-icons a {
+    color: white;
+    margin-right: 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ffb703;
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-container > div {
+        width: 100%;
+    }
+
+    .social-icons a {
+        font-size: 20px;
+        margin: 0 8px;
+    }
+}
